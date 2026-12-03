@@ -88,15 +88,14 @@ I build local-first AI developer tools, explore systems and Git internals from f
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `JavaScript (ES6+)` · `TypeScript` · `Bash / Shell` · `HTML5` · `CSS3` |
-| **Frontend & AI** | `React` · `Next.js` · `Vite` · `Tailwind CSS` · `Transformers.js / ONNX` · `Plotly.js` · `Chart.js` |
-| **Systems & Tooling** | `Git & GitHub` · `GNU Make` · `Org-mode` · `oxlint` · `Vercel` |
+| **Languages** | `Python` · `HTML5` · `CSS3` |
+| **Systems & Tooling** | `Git & GitHub` · `Vercel` |
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvercel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvercel&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvercel&theme=dark" alt="Tech Stack Icons" />
   </picture>
 </p>
 
