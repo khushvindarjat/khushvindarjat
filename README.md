@@ -10,9 +10,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=A1A1AA&center=true&vCenter=true&width=640&height=32&lines=In-browser+ONNX+inference+%26+LLM+telemetry+labs;Git+internals+from+first+principles+in+Python+%26+Bash;React%2C+TypeScript+%26+verifiable+web+interfaces" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=52525B&center=true&vCenter=true&width=640&height=32&lines=In-browser+ONNX+inference+%26+LLM+telemetry+labs;Git+internals+from+first+principles+in+Python+%26+Bash;React%2C+TypeScript+%26+verifiable+web+interfaces" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=A1A1AA&center=true&vCenter=true&width=640&height=32&lines=In-browser+ONNX+inference+%26+LLM+telemetry+labs;Git+internals+from+first+principles+in+Python+%26+Bash;React%2C+TypeScript+%26+verifiable+web+interfaces" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=A1A1AA&center=true&vCenter=true&width=640&height=32&lines=Building+local+AI+tools+%26+developer+utilities;Exploring+Git+internals+%26+Python+CLI+systems;Shipping+clean%2C+minimal+web+interfaces" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=52525B&center=true&vCenter=true&width=640&height=32&lines=Building+local+AI+tools+%26+developer+utilities;Exploring+Git+internals+%26+Python+CLI+systems;Shipping+clean%2C+minimal+web+interfaces" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=A1A1AA&center=true&vCenter=true&width=640&height=32&lines=Building+local+AI+tools+%26+developer+utilities;Exploring+Git+internals+%26+Python+CLI+systems;Shipping+clean%2C+minimal+web+interfaces" alt="Typing SVG" />
   </picture>
 </p>
 
