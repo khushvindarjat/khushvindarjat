@@ -94,9 +94,9 @@ I build local-first AI developer tools, explore systems and Git internals from f
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,vite,tailwind,html,css,bash,git,github,vercel&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,vite,tailwind,html,css,bash,git,github,vercel&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,vite,tailwind,html,css,bash,git,github,vercel&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Chtml%2Ccss%2Cbash%2Cgit%2Cgithub%2Cvercel&theme=dark" alt="Tech Stack Icons" />
   </picture>
 </p>
 
